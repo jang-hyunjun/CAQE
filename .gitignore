@@ -1,0 +1,25 @@
+__pycache__/
+__MACOSX
+_*/
+.*/
+*.py[cod]
+
+# Local datasets and downloaded corpora
+/data/
+/naturalstories/
+/OneStop-Eye-Movements/
+
+# Trained models and large generated artifacts
+/model/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+
+# Common experiment outputs
+/outputs/
+/runs/
+/wandb/
+/logs/
+*.log
